@@ -191,9 +191,9 @@ public final class Main {
             // System.exit(0) called to close AWT/SVG-created threads, if any.
             // AWTRenderer closes with window shutdown, so exit() should not
             // be called here
-            if (!MimeConstants.MIME_FOP_AWT_PREVIEW.equals(outputFormat)) {
-                System.exit(0);
-            }
+            // if (!MimeConstants.MIME_FOP_AWT_PREVIEW.equals(outputFormat)) {
+            //     System.exit(0);
+            // }
         } catch (Exception e) {
             if (options != null) {
                 options.getLogger().error("Exception", e);
